@@ -36,8 +36,7 @@ If you want to work on an existing project instead, [clone a repository](/docs/s
 
 1. Open the folder in VS Code with **File** > **Open Folder...**.
 
-    If prompted, confirm that you trust this folder you created. Only trust other projects when you know their source. Learn about [Workspace Trust](/docs/editing/workspaces/workspace-trust.md).
-
+    If prompted, confirm that you trust this folder you created. Only trust other projects when you know their source.
 1. Open the **Source Control** view (`kb(workbench.view.scm)`) and select **Initialize Repository**.
 
 Your folder is now a local Git repository. It has no commits yet, and nothing has been uploaded.
@@ -85,7 +84,7 @@ Staging selects the version of a file to include in the next commit. Committing 
 <!-- TODO: Capture the git-practice repository after the first commit, showing Add practice README in the Source Control Graph and no pending file changes. -->
 
 > [!NOTE]
-> To remove a file from staging without losing edits, select **-** (**Unstage Changes**) beside it in **Staged Changes**. This is different from **Discard Changes**, which removes edits. See [undo and discard options](/docs/sourcecontrol/staging-commits.md#undo-or-discard-changes) before removing work.
+> To remove a file from staging without losing edits, select **-** (**Unstage Changes**) beside it in **Staged Changes**. This is different from **Discard Changes**, which removes edits.
 
 You can stop here and continue using Git locally. To practice again, add a line to `README.md`, save it, review the **M** (modified) entry, then stage and commit the change.
 
@@ -103,6 +102,5 @@ This step is optional and requires a GitHub account. Publishing creates a reposi
 
 After publishing, future commits are still local until you push them. In the Source Control view, select **More Actions** (**...**) > **Push** to upload commits. **Sync Changes** does more: it pulls remote changes before pushing your commits.
 
-If a push fails, don't repeatedly sync or force-push. Use [source control troubleshooting](/docs/sourcecontrol/troubleshooting.md) to identify the cause.
-
+If a push fails, don't repeatedly sync or force-push. 
 
