@@ -17,8 +17,7 @@ If you want to work on an existing project instead, [clone a repository](/docs/s
     git --version
     ```
 
-    You should see a Git version number. If the command isn't found, restart VS Code after installing Git. If it still fails, see [source control troubleshooting](/docs/sourcecontrol/troubleshooting.md).
-
+    You should see a Git version number. If the command isn't found, restart VS Code after installing Git. 
 1. Configure the author name and email for your commits. Replace the placeholders with your details:
 
     ```bash
