@@ -40,10 +40,6 @@ If you want to work on an existing project instead, [clone a repository](/docs/s
 
 1. Open the **Source Control** view (`kb(workbench.view.scm)`) and select **Initialize Repository**.
 
-    ![Screenshot showing the Initialize Repository button in the Source Control view.](images/quickstart/initialize-repository.png)
-
-    If the button isn't visible, open the Command Palette (`kb(workbench.action.showCommands)`) and run **Git: Initialize Repository**.
-
 Your folder is now a local Git repository. It has no commits yet, and nothing has been uploaded.
 
 ## Step 2: Make changes and review
